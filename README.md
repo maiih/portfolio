@@ -15,7 +15,6 @@ Bem-vindo ao repositório do meu portfólio pessoal! Este é um espaço onde apr
 O portfólio foi projetado com uma experiência de usuário fluida em mente. As principais funcionalidades incluem:
 
 * **Navbar Dinâmica:** A barra de navegação permanece oculta na seção de introdução para uma imersão total e aparece com uma animação suave, fixando-se no topo da página assim que o usuário rola para as seções de conteúdo.
-* **Design Responsivo:** Totalmente adaptado para uma visualização perfeita em qualquer dispositivo, seja desktop, tablet ou mobile.
 * **Seções Interativas:**
     * **Projetos:** Apresenta meus trabalhos principais com cards e modais do Bootstrap para exibir mais detalhes.
     * **Sobre Mim:** Uma breve descrição da minha trajetória, paixão por tecnologia e as ferramentas com as quais trabalho.
