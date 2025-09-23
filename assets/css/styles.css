@@ -41,7 +41,7 @@ html {
 
 @media (max-width: 768px) {
     .name {
-        font-size: 4rem; 
+        font-size: 3.5rem; 
     }
 
     .subtitle {
@@ -51,14 +51,13 @@ html {
 
 @media (max-width: 480px) {
     .name {
-        font-size: 4rem; 
+        font-size: 3rem; 
     }
 
     .subtitle {
         font-size: 1rem;
     }
 }
-
 body {
     background-color: black;
 }
