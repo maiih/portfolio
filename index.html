@@ -15,33 +15,44 @@
 </head>
 
 <body>
-    <nav>
-        <div class="container justify-content-between d-flex align-items-center py-3">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container py-3">
             <a class="navbar-brand" href="#introducao">
                 <img src="assets/imgs/logo.png" alt="Logo do Portfolio" width="60" height="60"
                     class="d-inline-block align-text-top">
             </a>
-            <ul class="nav">
-                <li class="nav-item fs-5">
-                    <a class="nav-link" href="#introducao">Início</a>
-                </li>
-                <li class="nav-item fs-5">
-                    <a class="nav-link" href="#projetos">Projetos</a>
-                </li>
-                <li class="nav-item fs-5">
-                    <a class="nav-link" href="#sobre">Sobre Mim</a>
-                </li>
-                <li class="nav-item fs-5">
-                    <a class="nav-link" href="#contato">Contato</a>
-                </li>
-            </ul>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item fs-5">
+                        <a class="nav-link" href="#introducao">Início</a>
+                    </li>
+                    <li class="nav-item fs-5">
+                        <a class="nav-link" href="#projetos">Projetos</a>
+                    </li>
+                    <li class="nav-item fs-5">
+                        <a class="nav-link" href="#sobre">Sobre Mim</a>
+                    </li>
+                    <li class="nav-item fs-5">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
         </div>
     </nav>
-    <section id="introducao" class="section-full-intro">
-        <div class="container">
+
+    <section id="introducao" class="section-full-intro d-flex align-items-center">
+        <div class="container-fluid px-4">
             <div class="titles-container text-center" id="tsparticles">
-                <h1 class="name sectionTitleFont bounce-in-top">Maikelen Pasquali</h1>
-                <h2 class="subtitle"><span class="typing-effect">Desenvolvedora Full Stack</span></h2>
+
+                <h1 class="name sectionTitleFont bounce-in-top display-1">Maikelen Pasquali</h1>
+
+                <h2 class="subtitle fs-4 fs-lg-2"><span class="typing-effect">Desenvolvedora Full Stack</span></h2>
             </div>
         </div>
     </section>

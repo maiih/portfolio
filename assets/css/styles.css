@@ -41,6 +41,27 @@ html {
     font-style: normal;
 }
 
+@media (max-width: 768px) {
+    .name {
+        font-size: 60px;
+        line-height: 1.1;
+    }
+
+    .subtitle {
+        font-size: 1.5em;
+    }
+}
+
+@media (max-width: 480px) {
+    .name {
+        font-size: 48px;
+    }
+
+    .subtitle {
+        font-size: 1.2em;
+    }
+}
+
 body {
     background-color: black;
 }
@@ -55,6 +76,7 @@ nav {
 
 ul {
     list-style: none;
+    gap: 20px;
 }
 
 nav {
@@ -76,10 +98,19 @@ nav.navbar-scrolled {
 
 }
 
+.navbar-toggler-icon {
+    color: white;
+    border: none;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
 .nav-link {
     color: white;
     transition: transform 0.2s ease-in-out;
-    ;
+
 }
 
 .nav-link:hover {
