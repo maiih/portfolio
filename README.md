@@ -2,6 +2,10 @@
 
 # Portfólio Pessoal | Maikelen Pasquali
 
+<a href="https://maiih.github.io/portfolio/" target="_blank">
+  <img src="https://img.shields.io/badge/Acessar_Site_Online-34A853?style=for-the-badge&logo=github&logoColor=white" alt="Link para o site">
+</a>
+
 </div>
 
 Bem-vindo ao repositório do meu portfólio pessoal! Este é um espaço onde apresento minhas habilidades, projetos e um pouco sobre minha jornada como Desenvolvedora Full Stack. O projeto foi desenvolvido para ser limpo, responsivo e interativo.
